@@ -1,0 +1,11 @@
+.user-auth, .user-unauth {
+  display: none;
+}
+
+.user-block.unauth .user-unauth {
+  display: block;
+}
+
+.user-block.auth .user-auth {
+  display: block;
+}
