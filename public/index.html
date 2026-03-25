@@ -1,0 +1,215 @@
+<!doctype html>
+
+<html lang="ru">
+    <head>
+        <title>AskPupkin</title>
+        <meta http-equiv="Content-Type" , content="text/html; charset=utf-8" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <link href="static/css/styles.css" rel="stylesheet" />
+    </head>
+    <body>
+        <!--шапка-->
+        <header
+            class="sticky-top d-flex justify-content-between p-3 bg-light border-3"
+        >
+            <h1 class="align-content-center">AskPupkin</h1>
+            <!--поиск-->
+            <div class="d-flex align-items-start">
+                <input class="form-control my-3" placeholder="Search" />
+                <button class="btn btn-primary my-3 ms-3">Ask!</button>
+            </div>
+            <!-- левая часть с аватаркой и кнопочками -->
+            <div class="user-block auth">
+                <!-- авторизованный пользователь -->
+                <div class="user-auth">
+                    <div class="d-flex align-items-center">
+                        <img src="static/img/default_avatar.png" , alt="avatar" />
+                        <div class="align-items-center">
+                            <p>DR.Pepper</p>
+                            <div class="d-flex">
+                                <a href="#">settings</a>
+                                <a class="ms-3" href="#">log out</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- неавторизованный пользователь -->
+                <div class="user-unauth">
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="#">login</a>
+                        <a href="#">register</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- середина -->
+        <div class="container-fluid g-3 p-3">
+            <div class="row">
+                <!-- основная часть -->
+                <main class="col-12 col-md-8">
+                    <div class="d-flex align-items-center gap-3">
+                        <h1>New Questions:</h1>
+                        <a class="fs-3" href="#">Hot Questions</a>
+                    </div>
+                    <!-- одна карточка -->
+                    <div class="d-flex border p-3 gap-3 mt-3">
+                        <!-- аватарка со стрелочками -->
+                        <div>
+                            <img
+                                src="static/img/default_avatar.png"
+                                alt="avatar"
+                            />
+                            <div class="d-flex justify-content-center">
+                                <input
+                                    class="d-block"
+                                    type="number"
+                                    value="5"
+                                    min="0"
+                                    max="10"
+                                />
+                            </div>
+                        </div>
+                        <div>
+                            <h2>
+                                <a href="#">Guys how to build a moonpark?</a>
+                            </h2>
+                            <p>Guys i have a trouble with the moonpark?</p>
+                            <div class="d-flex gap-3">
+                                <a href="#">answer (3)</a>
+                                <h6>Tags:</h6>
+                                <a href="#">black-jack</a>
+                                <a href="#">bender</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- вторая карточка -->
+                    <div class="d-flex border p-3 gap-3 mt-3">
+                        <!-- аватарка со стрелочками -->
+                        <div>
+                            <img
+                                src="static/img/default_avatar.png"
+                                alt="avatar"
+                            />
+                            <div class="d-flex justify-content-center">
+                                <input
+                                    class="d-block"
+                                    type="number"
+                                    value="5"
+                                    min="0"
+                                    max="10"
+                                />
+                            </div>
+                        </div>
+                        <div>
+                            <h2>
+                                <a href="#">Guys how to build a moonpark?</a>
+                            </h2>
+                            <p>Guys i have a trouble with the moonpark?</p>
+                            <div class="d-flex gap-3">
+                                <a href="#">answer (3)</a>
+                                <h6>Tags:</h6>
+                                <a href="#">black-jack</a>
+                                <a href="#">bender</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- третья карточка -->
+                    <div class="d-flex border p-3 gap-3 mt-3">
+                        <!-- аватарка со стрелочками -->
+                        <div>
+                            <img
+                                src="static/img/default_avatar.png"
+                                alt="avatar"
+                            />
+                            <div class="d-flex justify-content-center">
+                                <input
+                                    class="d-block"
+                                    type="number"
+                                    value="5"
+                                    min="0"
+                                    max="10"
+                                />
+                            </div>
+                        </div>
+                        <div>
+                            <h2>
+                                <a href="#">Guys how to build a moonpark?</a>
+                            </h2>
+                            <p>Guys i have a trouble with the moonpark?</p>
+                            <div class="d-flex gap-3">
+                                <a href="#">answer (3)</a>
+                                <h6>Tags:</h6>
+                                <a href="#">black-jack</a>
+                                <a href="#">bender</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- четвертая карточка -->
+                    <div class="d-flex border p-3 gap-3 mt-3">
+                        <!-- аватарка со стрелочками -->
+                        <div>
+                            <img
+                                src="static/img/default_avatar.png"
+                                alt="avatar"
+                            />
+                            <div class="d-flex justify-content-center">
+                                <input
+                                    class="d-block"
+                                    type="number"
+                                    value="5"
+                                    min="0"
+                                    max="10"
+                                />
+                            </div>
+                        </div>
+                        <div>
+                            <h2>
+                                <a href="#">Guys how to build a moonpark?</a>
+                            </h2>
+                            <p>Guys i have a trouble with the moonpark?</p>
+                            <div class="d-flex gap-3">
+                                <a href="#">answer (3)</a>
+                                <h6>Tags:</h6>
+                                <a href="#">black-jack</a>
+                                <a href="#">bender</a>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+                <!-- левая часть -->
+                <aside class="col-12 col-md-4">
+                    <h1>Popular tags</h1>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#" class="fs-4">perl</a>
+                        <a href="#" class="fs-2">python</a>
+                        <a href="#" class="fs-2">TechnoPark</a>
+                        <a href="#" class="fs-4">MySQL</a>
+                        <a href="#" class="fs-2">django</a>
+                        <a href="#" class="fs-4">Mail.ru</a>
+                        <a href="#" class="fs-2">Voloshin</a>
+                        <a href="#" class="fs-4">Firefox</a>
+                    </div>
+                    <h1>Best members:</h1>
+                    <div>
+                        <a href="#" class="fs-4 d-block">Mr.Freeman</a>
+                        <a href="#" class="fs-4 d-block">Dr.House</a>
+                        <a href="#" class="fs-4 d-block">Bender</a>
+                        <a href="#" class="fs-4 d-block">Queen Victoria</a>
+                        <a href="#" class="fs-4 d-block">V.Pupkin</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <footer class="d-flex gap-3 m-3">
+            <button class="btn btn-light fs-4">1</button>
+            <button class="btn btn-light fs-4">2</button>
+            <button class="btn btn-light fs-4">3</button>
+            <button class="btn btn-light fs-4">...</button>
+            <button class="btn btn-light fs-4">99</button>
+        </footer>
+    </body>
+</html>
